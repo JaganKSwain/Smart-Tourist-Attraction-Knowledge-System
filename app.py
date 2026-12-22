@@ -444,7 +444,7 @@ def main() -> None:
                 <div style="font-size:1.05rem;font-weight:700;color:#F8FAFC;">Jagan Kumar Swain</div>
                 <div style="font-size:0.84rem;color:#94A3B8;margin-top:0.2rem;">
                     Roll: <code style="color:#FDE68A;">202456652</code><br>
-                    CSE-F &bull; AIML<br>
+                    ECE-B &bull; AIML<br>
                     NIST University
                 </div>
             </div>

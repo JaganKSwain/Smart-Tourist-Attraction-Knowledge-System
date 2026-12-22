@@ -24,6 +24,9 @@ dist/
 *.log
 *.tmp
 
+# Local build/report scripts
+src/generate_report_pdf.py
+
 # OS & editor files
 .DS_Store
 Thumbs.db

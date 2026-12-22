@@ -2,7 +2,7 @@
 
 * **Student Name:** Jagan Kumar Swain
 * **Roll Number:** `202456652`
-* **Section / Department:** `CSE-F` | `AIML` | Department of Computer Science and Engineering, NIST University
+* **Section / Department:** `ECE-B` | `AIML` | Department of Computer Science and Engineering, NIST University
 * **Submission Window:** Within 5 days of distribution
 
 ---
