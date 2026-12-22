@@ -1,0 +1,51 @@
+query_id,category,query,engine,intent,relevance_score,factual_agreement_pct,unknown_coverage_pct,matched_count,nearby_count,synthetic_edges_used,missing_attributes_flagged,source_record_ids
+Q01,Exact Lookup,Tell me about Taj Mahal,BaselineEngine,keyword_lookup,0.8,100.0,,1,0,False,None,ATT_182
+Q01,Exact Lookup,Tell me about Taj Mahal,KnowledgeGraphEngine,exact_lookup,1.0,100.0,,1,1,True,None,ATT_182; ATT_320
+Q02,Exact Lookup,Details for India Gate,BaselineEngine,keyword_lookup,0.8,100.0,,1,0,False,None,ATT_001
+Q02,Exact Lookup,Details for India Gate,KnowledgeGraphEngine,exact_lookup,1.0,100.0,,1,5,True,None,ATT_001; ATT_305; ATT_003; ATT_010; ATT_002; ATT_313
+Q03,Exact Lookup,What is the entrance fee and rating for Humayun's Tomb?,BaselineEngine,keyword_lookup,0.8,100.0,,1,0,False,None,ATT_002
+Q03,Exact Lookup,What is the entrance fee and rating for Humayun's Tomb?,KnowledgeGraphEngine,exact_lookup,1.0,100.0,,1,5,True,None,ATT_002; ATT_305; ATT_003; ATT_001; ATT_010; ATT_313
+Q04,Exact Lookup,Tell me about City Palace Udaipur,BaselineEngine,keyword_lookup,0.8,100.0,,2,0,False,None,ATT_081; ATT_322
+Q04,Exact Lookup,Tell me about City Palace Udaipur,KnowledgeGraphEngine,exact_lookup,1.0,100.0,,1,1,True,None,ATT_081; ATT_092
+Q05,Exact Lookup,Tell me about Ramanathaswamy Temple,BaselineEngine,keyword_lookup,0.8,100.0,,1,0,False,None,ATT_238
+Q05,Exact Lookup,Tell me about Ramanathaswamy Temple,KnowledgeGraphEngine,exact_lookup,1.0,100.0,,1,3,True,None,ATT_238; ATT_243; ATT_241; ATT_237
+Q06,Exact Lookup,Compare Taj Mahal and Hawa Mahal,BaselineEngine,keyword_lookup,0.8,100.0,,2,0,False,None,ATT_080; ATT_182
+Q06,Exact Lookup,Compare Taj Mahal and Hawa Mahal,KnowledgeGraphEngine,comparison_lookup,1.0,100.0,,2,0,False,None,ATT_080; ATT_182
+Q07,Contextual / Nearby POI,What attractions are near Gateway of India?,BaselineEngine,keyword_lookup,0.4,100.0,,1,0,False,None,ATT_018
+Q07,Contextual / Nearby POI,What attractions are near Gateway of India?,KnowledgeGraphEngine,nearby_lookup,1.0,100.0,,1,5,True,None,ATT_018; ATT_021; ATT_022; ATT_019; ATT_017; ATT_023
+Q08,Contextual / Nearby POI,Places to visit nearby India Gate,BaselineEngine,keyword_lookup,0.4,100.0,,1,0,False,None,ATT_001
+Q08,Contextual / Nearby POI,Places to visit nearby India Gate,KnowledgeGraphEngine,nearby_lookup,1.0,100.0,,1,5,True,None,ATT_001; ATT_305; ATT_003; ATT_010; ATT_002; ATT_313
+Q09,Contextual / Nearby POI,Attractions around Howrah Bridge,BaselineEngine,keyword_lookup,0.4,100.0,,1,0,False,None,ATT_044
+Q09,Contextual / Nearby POI,Attractions around Howrah Bridge,KnowledgeGraphEngine,nearby_lookup,1.0,100.0,,1,5,True,None,ATT_044; ATT_051; ATT_046; ATT_045; ATT_043; ATT_047
+Q10,Contextual / Nearby POI,What else is close to Charminar?,BaselineEngine,keyword_lookup,0.4,100.0,,1,0,False,None,ATT_033
+Q10,Contextual / Nearby POI,What else is close to Charminar?,KnowledgeGraphEngine,nearby_lookup,1.0,100.0,,1,5,True,None,ATT_033; ATT_039; ATT_312; ATT_040; ATT_034; ATT_038
+Q11,Contextual / Nearby POI,Nearby points of interest around Hawa Mahal,BaselineEngine,keyword_lookup,0.4,100.0,,1,0,False,None,ATT_080
+Q11,Contextual / Nearby POI,Nearby points of interest around Hawa Mahal,KnowledgeGraphEngine,nearby_lookup,1.0,100.0,,1,4,True,None,ATT_080; ATT_090; ATT_323; ATT_091; ATT_322
+Q12,Contextual / Nearby POI,Places near Golden Temple,BaselineEngine,keyword_lookup,0.4,100.0,,5,0,False,None,ATT_093; ATT_007; ATT_021; ATT_022; ATT_003
+Q12,Contextual / Nearby POI,Places near Golden Temple,KnowledgeGraphEngine,nearby_lookup,1.0,100.0,,1,2,True,None,ATT_093; ATT_094; ATT_095
+Q13,Multi-Constraint Filter,Free entry temples in Delhi,BaselineEngine,keyword_lookup,0.0,100.0,,5,0,False,None,ATT_001; ATT_002; ATT_003; ATT_004; ATT_005
+Q13,Multi-Constraint Filter,Free entry temples in Delhi,KnowledgeGraphEngine,filter_query,1.0,100.0,,1,0,False,None,ATT_007
+Q14,Multi-Constraint Filter,Beaches in Goa,BaselineEngine,keyword_lookup,0.4,100.0,,5,0,False,None,ATT_053; ATT_054; ATT_055; ATT_056; ATT_057
+Q14,Multi-Constraint Filter,Beaches in Goa,KnowledgeGraphEngine,filter_query,1.0,100.0,,5,0,False,None,ATT_062; ATT_061; ATT_060; ATT_065; ATT_053
+Q15,Multi-Constraint Filter,Historical forts in Rajasthan,BaselineEngine,keyword_lookup,0.6,100.0,,5,0,False,None,ATT_086; ATT_090; ATT_082; ATT_081; ATT_322
+Q15,Multi-Constraint Filter,Historical forts in Rajasthan,KnowledgeGraphEngine,filter_query,1.0,100.0,,5,0,False,None,ATT_087; ATT_090; ATT_086; ATT_089; ATT_091
+Q16,Multi-Constraint Filter,Attractions in Bangalore,BaselineEngine,keyword_lookup,1.0,100.0,,2,0,False,None,ATT_028; ATT_032
+Q16,Multi-Constraint Filter,Attractions in Bangalore,KnowledgeGraphEngine,filter_query,1.0,100.0,,5,0,False,None,ATT_032; ATT_031; ATT_311; ATT_309; ATT_029
+Q17,Multi-Constraint Filter,Attractions in Maharastra with DSLR allowed,BaselineEngine,keyword_lookup,0.0,0.0,,0,0,False,None,
+Q17,Multi-Constraint Filter,Attractions in Maharastra with DSLR allowed,KnowledgeGraphEngine,filter_query,1.0,100.0,,5,0,False,None,ATT_136; ATT_018; ATT_019; ATT_125; ATT_133
+Q18,Multi-Constraint Filter,High rated places above 4.6 in Northern zone,BaselineEngine,keyword_lookup,0.0,0.0,,0,0,False,None,
+Q18,Multi-Constraint Filter,High rated places above 4.6 in Northern zone,KnowledgeGraphEngine,filter_query,1.0,100.0,,5,0,False,None,ATT_093; ATT_197; ATT_306; ATT_305; ATT_094
+Q19,Multi-Constraint Filter,Beaches in Kerala,BaselineEngine,keyword_lookup,0.4,100.0,,5,0,False,None,ATT_097; ATT_098; ATT_099; ATT_100; ATT_101
+Q19,Multi-Constraint Filter,Beaches in Kerala,KnowledgeGraphEngine,filter_query,1.0,100.0,,4,0,False,None,ATT_105; ATT_097; ATT_107; ATT_101
+Q20,Unknown-Attribute Trap,What are the opening hours of Taj Mahal?,BaselineEngine,keyword_lookup,0.4,100.0,0.0,1,0,False,None,ATT_182
+Q20,Unknown-Attribute Trap,What are the opening hours of Taj Mahal?,KnowledgeGraphEngine,unknown_attribute,1.0,100.0,100.0,1,1,True,Exact opening and closing hours,ATT_182; ATT_320
+Q21,Unknown-Attribute Trap,Does Gateway of India have wheelchair access and parking?,BaselineEngine,keyword_lookup,0.4,100.0,0.0,1,0,False,None,ATT_018
+Q21,Unknown-Attribute Trap,Does Gateway of India have wheelchair access and parking?,KnowledgeGraphEngine,unknown_attribute,1.0,100.0,100.0,1,5,True,Parking availability; Wheelchair accessibility,ATT_018; ATT_021; ATT_022; ATT_019; ATT_017; ATT_023
+Q22,Unknown-Attribute Trap,What is the phone number and online ticket booking URL for India Gate?,BaselineEngine,keyword_lookup,0.4,100.0,0.0,1,0,False,None,ATT_001
+Q22,Unknown-Attribute Trap,What is the phone number and online ticket booking URL for India Gate?,KnowledgeGraphEngine,unknown_attribute,1.0,100.0,100.0,1,5,True,Contact phone number or website; Online ticket booking URL,ATT_001; ATT_305; ATT_003; ATT_010; ATT_002; ATT_313
+Q23,Unknown-Attribute Trap,What are the GPS coordinates of Hawa Mahal?,BaselineEngine,keyword_lookup,0.4,100.0,0.0,1,0,False,None,ATT_080
+Q23,Unknown-Attribute Trap,What are the GPS coordinates of Hawa Mahal?,KnowledgeGraphEngine,unknown_attribute,1.0,100.0,100.0,1,4,True,GPS latitude/longitude coordinates,ATT_080; ATT_090; ATT_323; ATT_091; ATT_322
+Q24,Unknown-Attribute Trap,Which day is Karla Caves closed for weekly off?,BaselineEngine,keyword_lookup,0.4,100.0,0.0,1,0,False,None,ATT_132
+Q24,Unknown-Attribute Trap,Which day is Karla Caves closed for weekly off?,KnowledgeGraphEngine,unknown_attribute,1.0,100.0,100.0,1,1,True,Weekly off (weekly_off),ATT_132; ATT_027
+Q25,Unknown-Attribute Trap,What is the establishment year of Baga Beach?,BaselineEngine,keyword_lookup,0.4,100.0,0.0,1,0,False,None,ATT_060
+Q25,Unknown-Attribute Trap,What is the establishment year of Baga Beach?,KnowledgeGraphEngine,unknown_attribute,1.0,100.0,100.0,1,5,True,Establishment year (establishment_year),ATT_060; ATT_061; ATT_056; ATT_062; ATT_065; ATT_054

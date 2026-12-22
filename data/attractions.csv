@@ -1,0 +1,324 @@
+record_id,zone,state,city,name,category,establishment_year,visit_duration_hrs,google_rating,entrance_fee_inr,airport_within_50km,weekly_off,significance,dslr_allowed,google_reviews_lakhs,best_time_to_visit,weekly_off_status,display_name,missing_fields
+ATT_001,Northern,Delhi,Delhi,India Gate,War Memorial,1921,0.5,4.6,0,Yes,No weekly off (open all week),Historical,Yes,2.6,Evening,explicit_none,India Gate,None
+ATT_002,Northern,Delhi,Delhi,Humayun's Tomb,Tomb,1572,2.0,4.5,30,Yes,No weekly off (open all week),Historical,Yes,0.4,Afternoon,explicit_none,Humayun's Tomb,None
+ATT_003,Northern,Delhi,Delhi,Akshardham Temple,Temple,2005,5.0,4.6,60,Yes,No weekly off (open all week),Religious,No,0.4,Afternoon,explicit_none,Akshardham Temple,None
+ATT_004,Northern,Delhi,Delhi,Waste to Wonder Park,Theme Park,2019,2.0,4.1,50,Yes,Monday,Environmental,Yes,0.27,Evening,specified_day,Waste to Wonder Park,None
+ATT_005,Northern,Delhi,Delhi,Jantar Mantar,Observatory,1724,2.0,4.2,15,Yes,No weekly off (open all week),Scientific,Yes,0.31,Morning,explicit_none,Jantar Mantar,None
+ATT_006,Northern,Delhi,Delhi,Chandni Chowk,Market,1700,3.0,4.2,0,Yes,Sunday,Market,Yes,0.25,Afternoon,specified_day,Chandni Chowk,None
+ATT_007,Northern,Delhi,Delhi,Lotus Temple,Temple,1986,1.0,4.5,0,Yes,Monday,Religious,Yes,0.59,Evening,specified_day,Lotus Temple,None
+ATT_008,Northern,Delhi,Delhi,Red Fort,Fort,1648,2.0,4.5,35,Yes,No weekly off (open all week),Historical,Yes,1.5,Afternoon,explicit_none,Red Fort,None
+ATT_009,Northern,Delhi,Delhi,Agrasen ki Baoli,Stepwell,1400,1.0,4.2,0,Yes,No weekly off (open all week),Historical,Yes,0.41,Afternoon,explicit_none,Agrasen ki Baoli,None
+ATT_010,Northern,Delhi,Delhi,Sunder Nursery,Park,1600,2.0,4.6,0,Yes,No weekly off (open all week),Botanical,Yes,0.16,Afternoon,explicit_none,Sunder Nursery,None
+ATT_011,Northern,Delhi,Delhi,Garden of Five Senses,Park,2003,2.0,4.1,35,Yes,No weekly off (open all week),Botanical,Yes,0.23,Morning,explicit_none,Garden of Five Senses,None
+ATT_012,Northern,Delhi,Delhi,Lodhi Garden,Park,1500,1.0,4.5,0,Yes,No weekly off (open all week),Botanical,Yes,0.48,All,explicit_none,Lodhi Garden,None
+ATT_013,Northern,Delhi,Delhi,National Gallery of Modern Art,Museum,1954,3.0,4.5,20,Yes,Monday,Artistic,Yes,0.08,All,specified_day,National Gallery of Modern Art,None
+ATT_014,Northern,Delhi,Delhi,National Zoological Park,Zoo,1959,3.0,4.1,80,Yes,Friday,Environmental,Yes,0.41,All,specified_day,National Zoological Park,None
+ATT_015,Northern,Delhi,Delhi,Qutub Minar,Monument,1192,1.0,4.5,35,Yes,No weekly off (open all week),Historical,Yes,1.37,Afternoon,explicit_none,Qutub Minar,None
+ATT_016,Northern,Delhi,Delhi,National Science Centre,Science,1992,5.0,4.4,70,Yes,No weekly off (open all week),Scientific,Yes,0.23,All,explicit_none,National Science Centre,None
+ATT_017,Western,Maharashtra,Mumbai,Marine Drive,Promenade,Not available in dataset,2.0,4.5,0,Yes,No weekly off (open all week),Scenic,Yes,1.5,Evening,explicit_none,Marine Drive,establishment_year
+ATT_018,Western,Maharashtra,Mumbai,Gateway of India,Monument,1924,1.0,4.6,0,Yes,No weekly off (open all week),Historical,Yes,3.6,All,explicit_none,Gateway of India,None
+ATT_019,Western,Maharashtra,Mumbai,Chhatrapati Shivaji Maharaj Vastu Sangrahalaya,Museum,1922,1.0,4.6,500,Yes,No weekly off (open all week),Historical,Yes,0.34,All,explicit_none,Chhatrapati Shivaji Maharaj Vastu Sangrahalaya,None
+ATT_020,Western,Maharashtra,Mumbai,Sanjay Gandhi National Park,National Park,1996,3.0,4.3,50,Yes,Monday,Wildlife,Yes,0.6,All,specified_day,Sanjay Gandhi National Park,None
+ATT_021,Western,Maharashtra,Mumbai,Siddhivinayak Temple,Temple,1881,2.0,4.8,0,Yes,No weekly off (open all week),Religious,No,1.05,All,explicit_none,Siddhivinayak Temple,None
+ATT_022,Western,Maharashtra,Mumbai,Mahalaxmi Temple,Temple,1831,1.0,4.7,0,Yes,No weekly off (open all week),Religious,No,0.33,All,explicit_none,Mahalaxmi Temple,None
+ATT_023,Western,Maharashtra,Mumbai,Haji Ali Dargah,Religious Shrine,1431,2.0,4.4,0,Yes,No weekly off (open all week),Religious,No,0.16,All,explicit_none,Haji Ali Dargah,None
+ATT_024,Western,Maharashtra,Mumbai,Chowpatty Beach,Beach,Not available in dataset,2.0,4.3,0,Yes,No weekly off (open all week),Recreational,Yes,0.05,Evening,explicit_none,Chowpatty Beach,establishment_year
+ATT_025,Western,Maharashtra,Mumbai,Essel World,Amusement Park,1986,5.0,4.3,1149,Yes,No weekly off (open all week),Recreational,Yes,0.27,All,explicit_none,Essel World,None
+ATT_026,Western,Maharashtra,Mumbai,Elephanta Caves,Monument,1987,4.0,4.3,550,Yes,No weekly off (open all week),Historical,Yes,0.35,All,explicit_none,Elephanta Caves,None
+ATT_027,Western,Maharashtra,Lonavala,Imagicaa,Amusement Park,2013,5.0,1.4,1149,No,Monday,Recreational,Yes,0.95,All,specified_day,Imagicaa,None
+ATT_028,Southern,Karnataka,Bengaluru,Bangalore Palace,Palace,1878,2.0,4.2,500,Yes,Monday,Historical,Yes,0.9,Morning,specified_day,Bangalore Palace,None
+ATT_029,Southern,Karnataka,Bengaluru,Lalbagh Botanical Garden,Botanical Garden,1760,1.5,4.4,20,Yes,No weekly off (open all week),Nature,Yes,1.5,Evening,explicit_none,Lalbagh Botanical Garden,None
+ATT_030,Southern,Karnataka,Bengaluru,Cubbon Park,Park,1870,1.0,4.4,0,Yes,No weekly off (open all week),Nature,Yes,1.32,Morning,explicit_none,Cubbon Park,None
+ATT_031,Southern,Karnataka,Bengaluru,Vidhana Soudha,Government Building,1956,0.5,4.6,0,Yes,No weekly off (open all week),Architectural,No,0.8,Morning,explicit_none,Vidhana Soudha,None
+ATT_032,Southern,Karnataka,Bengaluru,ISKCON Temple Bangalore,Temple,1997,1.0,4.6,0,Yes,No weekly off (open all week),Religious,Yes,1.14,Evening,explicit_none,ISKCON Temple Bangalore,None
+ATT_033,Southern,Telangana,Hyderabad,Charminar,Landmark,1591,1.0,4.5,25,Yes,Friday,Historical,Yes,2.1,Morning,specified_day,Charminar,None
+ATT_034,Southern,Telangana,Hyderabad,Golconda Fort,Fort,1600,2.0,4.4,30,Yes,No weekly off (open all week),Historical,Yes,1.2,Morning,explicit_none,Golconda Fort,None
+ATT_035,Southern,Telangana,Hyderabad,Hussain Sagar Lake,Lake,1563,1.0,4.3,0,Yes,No weekly off (open all week),Scenic,Yes,0.5,Evening,explicit_none,Hussain Sagar Lake,None
+ATT_036,Southern,Telangana,Hyderabad,Ramoji Film City,Film Studio,1996,4.0,4.4,1150,Yes,No weekly off (open all week),Entertainment,Yes,0.45,All,explicit_none,Ramoji Film City,None
+ATT_037,Southern,Telangana,Hyderabad,Salar Jung Museum,Museum,1951,2.0,4.4,20,Yes,No weekly off (open all week),Historical,Yes,0.67,All,explicit_none,Salar Jung Museum,None
+ATT_038,Southern,Telangana,Hyderabad,Qutb Shahi Tombs,Tombs,1600,1.0,4.4,25,Yes,No weekly off (open all week),Historical,Yes,0.2,Morning,explicit_none,Qutb Shahi Tombs,None
+ATT_039,Southern,Telangana,Hyderabad,Birla Mandir,Temple,1976,1.0,4.7,0,Yes,No weekly off (open all week),Religious,No,0.41,All,explicit_none,Birla Mandir,None
+ATT_040,Southern,Telangana,Hyderabad,Chowmahalla Palace,Palace,1800,1.5,4.4,80,Yes,No weekly off (open all week),Historical,Yes,0.45,Morning,explicit_none,Chowmahalla Palace,None
+ATT_041,Southern,Telangana,Hyderabad,Nehru Zoological Park,Zoo,1963,3.0,4.2,50,Yes,No weekly off (open all week),Wildlife,Yes,0.86,Morning,explicit_none,Nehru Zoological Park,None
+ATT_042,Southern,Telangana,Hyderabad,Lumbini Park,Park,1994,1.0,4.1,20,Yes,No weekly off (open all week),Recreational,Yes,0.73,Evening,explicit_none,Lumbini Park,None
+ATT_043,Eastern,West Bengal,Kolkata,Victoria Memorial,Museum,1921,1.5,4.6,30,Yes,Monday,Historical,Yes,0.73,Morning,specified_day,Victoria Memorial,None
+ATT_044,Eastern,West Bengal,Kolkata,Howrah Bridge,Bridge,1943,0.5,4.6,0,Yes,No weekly off (open all week),Architectural,No,1.2,All,explicit_none,Howrah Bridge,None
+ATT_045,Eastern,West Bengal,Kolkata,Indian Museum,Museum,1814,2.0,4.6,50,Yes,Monday,Historical,Yes,0.18,Morning,specified_day,Indian Museum,None
+ATT_046,Eastern,West Bengal,Kolkata,Dakshineswar Kali Temple,Temple,1855,1.0,4.7,0,Yes,No weekly off (open all week),Religious,Yes,0.82,Morning,explicit_none,Dakshineswar Kali Temple,None
+ATT_047,Eastern,West Bengal,Kolkata,Kalighat Kali Temple,Temple,1809,1.0,4.4,0,Yes,No weekly off (open all week),Religious,Yes,0.5,Morning,explicit_none,Kalighat Kali Temple,None
+ATT_048,Eastern,West Bengal,Kolkata,Eden Gardens,Cricket Ground,1864,3.0,4.1,2500,Yes,No weekly off (open all week),Sports,Yes,0.1,All,explicit_none,Eden Gardens,None
+ATT_049,Eastern,West Bengal,Kolkata,Alipore Zoological Gardens,Zoo,1876,2.0,4.3,25,Yes,No weekly off (open all week),Wildlife,Yes,0.66,Afternoon,explicit_none,Alipore Zoological Gardens,None
+ATT_050,Eastern,West Bengal,Kolkata,Science City Kolkata,Science,1997,3.0,4.4,60,Yes,No weekly off (open all week),Educational,Yes,0.88,All,explicit_none,Science City Kolkata,None
+ATT_051,Eastern,West Bengal,Kolkata,Belur Math,Site,1898,1.5,4.7,0,Yes,No weekly off (open all week),Religious,Yes,0.47,Morning,explicit_none,Belur Math,None
+ATT_052,Eastern,West Bengal,Kolkata,Marble Palace,Palace,1835,1.0,4.4,0,Yes,No weekly off (open all week),Historical,Yes,0.1,Afternoon,explicit_none,Marble Palace,None
+ATT_053,Southern,Goa,Goa,Calangute Beach,Beach,Not available in dataset,2.0,4.4,0,Yes,No weekly off (open all week),Scenic,Yes,0.26,Evening,explicit_none,Calangute Beach,establishment_year
+ATT_054,Southern,Goa,Goa,Basilica of Bom Jesus,Church,1605,1.0,4.5,0,Yes,No weekly off (open all week),Historical,Yes,0.59,Afternoon,explicit_none,Basilica of Bom Jesus,None
+ATT_055,Southern,Goa,Goa,Fort Aguada,Fort,1612,1.5,4.2,0,Yes,No weekly off (open all week),Historical,Yes,0.95,Morning,explicit_none,Fort Aguada,None
+ATT_056,Southern,Goa,Goa,Dudhsagar Falls,Waterfall,Not available in dataset,3.0,4.6,500,Yes,No weekly off (open all week),Nature,Yes,0.3,Afternoon,explicit_none,Dudhsagar Falls,establishment_year
+ATT_057,Southern,Goa,Goa,Anjuna Beach,Beach,Not available in dataset,2.0,4.4,0,Yes,No weekly off (open all week),Scenic,Yes,0.18,Evening,explicit_none,Anjuna Beach,establishment_year
+ATT_058,Southern,Goa,Goa,Chapora Fort,Fort,1617,1.0,4.2,0,Yes,No weekly off (open all week),Historical,Yes,0.19,Evening,explicit_none,Chapora Fort,None
+ATT_059,Southern,Goa,Goa,Se Cathedral,Church,1640,1.0,4.5,0,Yes,No weekly off (open all week),Historical,Yes,0.05,Afternoon,explicit_none,Se Cathedral,None
+ATT_060,Southern,Goa,Goa,Baga Beach,Beach,Not available in dataset,2.0,4.5,0,Yes,No weekly off (open all week),Scenic,Yes,0.35,Evening,explicit_none,Baga Beach,establishment_year
+ATT_061,Southern,Goa,Goa,Arambol Beach,Beach,Not available in dataset,2.0,4.6,0,Yes,No weekly off (open all week),Scenic,Yes,0.1,Evening,explicit_none,Arambol Beach,establishment_year
+ATT_062,Southern,Goa,Goa,Palolem Beach,Beach,Not available in dataset,2.0,4.6,0,Yes,No weekly off (open all week),Scenic,Yes,0.27,Evening,explicit_none,Palolem Beach,establishment_year
+ATT_063,Southern,Goa,Goa,Colva Beach,Beach,Not available in dataset,2.0,4.3,0,Yes,No weekly off (open all week),Scenic,Yes,0.1,Evening,explicit_none,Colva Beach,establishment_year
+ATT_064,Southern,Goa,Goa,Miramar Beach,Beach,Not available in dataset,1.5,4.2,0,Yes,No weekly off (open all week),Scenic,Yes,0.3,Evening,explicit_none,Miramar Beach,establishment_year
+ATT_065,Southern,Goa,Goa,Aguada Beach,Beach,Not available in dataset,2.0,4.5,0,Yes,No weekly off (open all week),Scenic,Yes,0.01,Evening,explicit_none,Aguada Beach,establishment_year
+ATT_066,Southern,Goa,Goa,Dr. Salim Ali Bird Santuary,Bird Sanctuary,1988,2.0,3.9,10,Yes,No weekly off (open all week),Wildlife,Yes,0.03,Afternoon,explicit_none,Dr. Salim Ali Bird Santuary,None
+ATT_067,Western,Gujarat,Ahmedabad,Sabarmati Ashram,Historical,1915,1.5,4.6,0,Yes,No weekly off (open all week),Historical,Yes,0.35,Morning,explicit_none,Sabarmati Ashram,None
+ATT_068,Western,Gujarat,Dwarka,Dwarkadhish Temple,Temple,-400,2.0,4.7,0,No,No weekly off (open all week),Religious,No,0.59,Evening,explicit_none,Dwarkadhish Temple,None
+ATT_069,Western,Gujarat,Junagadh,Gir National Park,National Park,1965,3.0,4.5,3500,No,No weekly off (open all week),Wildlife,Yes,0.08,Morning,explicit_none,Gir National Park,None
+ATT_070,Western,Gujarat,Bhuj,White Desert,Site,1950,2.5,4.6,0,Yes,No weekly off (open all week),Nature,Yes,0.12,Evening,explicit_none,White Desert,None
+ATT_071,Western,Gujarat,Vadodara,Laxmi Vilas Palace,Palace,1890,2.0,4.4,200,Yes,Monday,Historical,Yes,0.17,Afternoon,specified_day,Laxmi Vilas Palace,None
+ATT_072,Western,Gujarat,Somnath,Somnath Temple,Temple,1951,2.0,4.8,0,No,No weekly off (open all week),Religious,No,0.39,Morning,explicit_none,Somnath Temple,None
+ATT_073,Western,Gujarat,Rann of Kutch,Rann Utsav,Cultural,Not available in dataset,3.0,4.9,7500,Yes,No weekly off (open all week),Cultural,Yes,0.1,Evening,explicit_none,Rann Utsav,establishment_year
+ATT_074,Western,Gujarat,Kevadia,Statue of Unity,Monument,2018,3.0,4.6,350,No,Monday,Historical,Yes,0.67,All,specified_day,Statue of Unity,None
+ATT_075,Western,Gujarat,Gandhinagar,Dandi Kutir,Museum,2013,1.5,4.5,0,No,No weekly off (open all week),Historical,Yes,0.05,All,explicit_none,Dandi Kutir,None
+ATT_076,Western,Gujarat,Ahmedabad,Sabarmati Riverfront,Urban Development Project,2012,1.0,4.6,0,Yes,No weekly off (open all week),Recreational,Yes,0.1,Evening,explicit_none,Sabarmati Riverfront,None
+ATT_077,Western,Gujarat,Ahmedabad,Manek Chowk,Market,Not available in dataset,2.0,4.4,0,Yes,No weekly off (open all week),Food,Yes,0.49,Night,explicit_none,Manek Chowk,establishment_year
+ATT_078,Western,Gujarat,Ahmedabad,Kankaria Lake,Lake,1451,3.0,4.5,10,Yes,No weekly off (open all week),Recreational,Yes,0.3,Afternoon,explicit_none,Kankaria Lake,None
+ATT_079,Western,Gujarat,Ahmedabad,Science City,Science,2002,7.0,4.4,500,Yes,Monday,Educational,Yes,0.11,All,specified_day,Science City,None
+ATT_080,Northern,Rajasthan,Jaipur,Hawa Mahal,Palace,1799,1.0,4.4,50,Yes,No weekly off (open all week),Architectural,Yes,1.3,Morning,explicit_none,Hawa Mahal,None
+ATT_081,Northern,Rajasthan,Udaipur,City Palace,Palace,1559,2.0,4.4,300,Yes,No weekly off (open all week),Historical,Yes,0.51,All,explicit_none,City Palace (Udaipur),None
+ATT_082,Northern,Rajasthan,Jaisalmer,Jaisalmer Fort,Fort,1156,2.5,4.4,50,No,No weekly off (open all week),Historical,Yes,0.56,All,explicit_none,Jaisalmer Fort,None
+ATT_083,Northern,Rajasthan,Sawai Madhopur,Ranthambore National Park,Wildlife Sanctuary,1980,3.0,4.6,500,No,No weekly off (open all week),Wildlife,Yes,0.09,All,explicit_none,Ranthambore National Park,None
+ATT_084,Northern,Rajasthan,Pushkar,Pushkar Lake,Temple,1400,1.5,4.4,0,No,No weekly off (open all week),Religious,Yes,1.6,All,explicit_none,Pushkar Lake,None
+ATT_085,Northern,Rajasthan,Ajmer,Ajmer Sharif Dargah,Shrine,1236,1.0,4.6,0,Yes,No weekly off (open all week),Religious,No,0.35,All,explicit_none,Ajmer Sharif Dargah,None
+ATT_086,Northern,Rajasthan,Jodhpur,Mehrangarh Fort,Fort,1459,2.0,4.6,100,Yes,No weekly off (open all week),Historical,Yes,0.64,All,explicit_none,Mehrangarh Fort,None
+ATT_087,Northern,Rajasthan,Chittorgarh,Chittorgarh Fort,Fort,700,2.0,4.6,40,No,No weekly off (open all week),Historical,Yes,1.9,All,explicit_none,Chittorgarh Fort,None
+ATT_088,Northern,Rajasthan,Mount Abu,Dilwara Temples,Temple,1100,1.0,4.6,0,No,No weekly off (open all week),Religious,No,0.05,All,explicit_none,Dilwara Temples,None
+ATT_089,Northern,Rajasthan,Bikaner,Junagarh Fort,Fort,1589,2.0,4.5,50,Yes,No weekly off (open all week),Historical,Yes,0.32,All,explicit_none,Junagarh Fort,None
+ATT_090,Northern,Rajasthan,Jaipur,Amber Fort,Fort,1592,2.0,4.6,100,Yes,No weekly off (open all week),Historical,Yes,1.5,All,explicit_none,Amber Fort,None
+ATT_091,Northern,Rajasthan,Jaipur,Jaigarh Fort,Fort,1726,1.5,4.5,35,Yes,No weekly off (open all week),Historical,Yes,0.3,All,explicit_none,Jaigarh Fort,None
+ATT_092,Northern,Rajasthan,Udaipur,Lake Pichola,Lake,1362,1.0,4.6,0,Yes,No weekly off (open all week),Nature,Yes,0.5,All,explicit_none,Lake Pichola,None
+ATT_093,Northern,Punjab,Amritsar,Golden Temple (Harmandir Sahib),Religious Site,1604,1.5,4.9,0,Yes,No weekly off (open all week),Spiritual,Yes,1.9,All,explicit_none,Golden Temple (Harmandir Sahib),None
+ATT_094,Northern,Punjab,Amritsar,Jallianwala Bagh,Memorial,1951,1.0,4.8,0,Yes,No weekly off (open all week),Historical,Yes,0.3,Afternoon,explicit_none,Jallianwala Bagh,None
+ATT_095,Northern,Punjab,Amritsar,Wagah Border,Border Crossing,1950,2.0,4.8,0,Yes,No weekly off (open all week),Cultural,Yes,0.17,Evening,explicit_none,Wagah Border,None
+ATT_096,Northern,Punjab,Chandigarh,Rock Garden,Sculpture Garden,1976,2.0,4.5,30,Yes,No weekly off (open all week),Artistic,Yes,0.5,All,explicit_none,Rock Garden,None
+ATT_097,Southern,Kerala,Alappuzha,Alappuzha Beach,Beach,Not available in dataset,1.5,4.5,0,Yes,No weekly off (open all week),Recreational,Yes,0.11,All,explicit_none,Alappuzha Beach,establishment_year
+ATT_098,Southern,Kerala,Munnar,Munnar Tea Gardens,Scenic Area,Not available in dataset,2.0,4.3,0,No,No weekly off (open all week),Nature,Yes,0.3,All,explicit_none,Munnar Tea Gardens,establishment_year
+ATT_099,Southern,Kerala,Kochi,Fort Kochi,Site,1503,1.0,4.4,0,Yes,No weekly off (open all week),Historical,Yes,0.1,All,explicit_none,Fort Kochi,None
+ATT_100,Southern,Kerala,Thiruvananthapuram,Padmanabhaswamy Temple,Temple,Not available in dataset,1.0,4.7,0,Yes,No weekly off (open all week),Religious,No,0.46,All,explicit_none,Padmanabhaswamy Temple,establishment_year
+ATT_101,Southern,Kerala,Kozhikode,Kozhikode Beach,Beach,Not available in dataset,1.5,3.9,0,Yes,No weekly off (open all week),Recreational,Yes,0.059,All,explicit_none,Kozhikode Beach,establishment_year
+ATT_102,Southern,Kerala,Wayanad,Wayanad Wildlife Sanctuary,Wildlife Sanctuary,Not available in dataset,3.0,4.5,300,No,No weekly off (open all week),Wildlife,Yes,2.2,All,explicit_none,Wayanad Wildlife Sanctuary,establishment_year
+ATT_103,Southern,Kerala,Thekkady,Periyar National Park,National Park,1982,3.0,4.3,50,No,No weekly off (open all week),Wildlife,Yes,0.14,All,explicit_none,Periyar National Park,None
+ATT_104,Southern,Kerala,Kumarakom,Kumarakom Bird Sanctuary,Bird Sanctuary,1972,2.0,3.8,50,Yes,No weekly off (open all week),Wildlife,Yes,0.1,All,explicit_none,Kumarakom Bird Sanctuary,None
+ATT_105,Southern,Kerala,Varkala,Varkala Beach,Beach,Not available in dataset,2.0,4.6,0,Yes,No weekly off (open all week),Recreational,Yes,0.1,All,explicit_none,Varkala Beach,establishment_year
+ATT_106,Southern,Kerala,Bekal,Bekal Fort,Fort,1650,1.5,4.5,20,No,No weekly off (open all week),Historical,Yes,0.22,All,explicit_none,Bekal Fort,None
+ATT_107,Southern,Kerala,Kovalam,Kovalam Beach,Beach,Not available in dataset,2.0,4.4,0,Yes,No weekly off (open all week),Recreational,Yes,0.68,All,explicit_none,Kovalam Beach,establishment_year
+ATT_108,Southern,Kerala,Kannur,St. Angelo Fort,Fort,1505,1.0,4.4,20,Yes,No weekly off (open all week),Historical,Yes,0.11,All,explicit_none,St. Angelo Fort,None
+ATT_109,Southern,Kerala,Nelliyampathy,Seethargundu Viewpoint,Viewpoint,Not available in dataset,1.0,4.5,0,No,No weekly off (open all week),Nature,Yes,0.03,Morning,explicit_none,Seethargundu Viewpoint,establishment_year
+ATT_110,Southern,Kerala,Kochi,Kerala Folklore Museum,Cultural,2009,1.5,4.4,100,Yes,Monday,Cultural,Yes,0.1,All,specified_day,Kerala Folklore Museum,None
+ATT_111,Southern,Kerala,Kochi,Wonderla Amusement Park,Amusement Park,2016,5.5,4.6,750,Yes,No weekly off (open all week),Entertainment,Yes,0.41,All,explicit_none,Wonderla Amusement Park (Kochi),None
+ATT_112,Southern,Karnataka,Mysore,Mysore Palace,Palace,1912,2.0,4.6,50,Yes,No weekly off (open all week),Historical,Yes,2.5,All,explicit_none,Mysore Palace,None
+ATT_113,Southern,Karnataka,Hampi,Hampi Archaeological Ruins,Site,Not available in dataset,3.0,4.7,0,No,No weekly off (open all week),Historical,Yes,0.05,All,explicit_none,Hampi Archaeological Ruins,establishment_year
+ATT_114,Southern,Karnataka,Coorg,Abbey Falls,Waterfall,Not available in dataset,1.0,4.1,0,No,No weekly off (open all week),Nature,Yes,0.03,Morning,explicit_none,Abbey Falls,establishment_year
+ATT_115,Southern,Karnataka,Gokarna,Om Beach,Beach,Not available in dataset,2.0,4.5,0,No,No weekly off (open all week),Nature,Yes,0.09,All,explicit_none,Om Beach,establishment_year
+ATT_116,Southern,Karnataka,Chikmagalur,Mullayanagiri,Mountain Peak,Not available in dataset,3.0,4.5,0,No,No weekly off (open all week),Nature,Yes,0.05,All,explicit_none,Mullayanagiri,establishment_year
+ATT_117,Southern,Karnataka,Badami,Badami Cave Temples,Cave,600,1.5,4.6,30,No,No weekly off (open all week),Religious,No,0.2,All,explicit_none,Badami Cave Temples,None
+ATT_118,Southern,Karnataka,Shivamogga,Jog Falls,Waterfall,1900,1.5,4.6,30,No,No weekly off (open all week),Nature,Yes,0.23,Morning,explicit_none,Jog Falls,None
+ATT_119,Southern,Karnataka,Mangalore,Panambur Beach,Beach,Not available in dataset,1.5,4.5,0,Yes,No weekly off (open all week),Recreational,Yes,0.1,All,explicit_none,Panambur Beach,establishment_year
+ATT_120,Southern,Karnataka,Murudeshwar,Murudeshwar Temple,Temple,Not available in dataset,1.0,4.7,0,Yes,No weekly off (open all week),Religious,No,0.49,All,explicit_none,Murudeshwar Temple,establishment_year
+ATT_121,Southern,Karnataka,Bijapur,Gol Gumbaz,Mausoleum,1656,1.5,4.5,20,No,No weekly off (open all week),Historical,Yes,0.25,All,explicit_none,Gol Gumbaz,None
+ATT_122,Southern,Karnataka,Bandipur,Bandipur National Park,National Park,1974,3.0,4.4,300,No,No weekly off (open all week),Wildlife,Yes,0.15,Morning,explicit_none,Bandipur National Park,None
+ATT_123,Southern,Karnataka,Halebidu,Halebidu Hoysaleswara Temple,Temple,1121,1.0,4.7,15,No,No weekly off (open all week),Religious,No,0.11,All,explicit_none,Halebidu Hoysaleswara Temple,None
+ATT_124,Western,Maharashtra,Pune,Shaniwar Wada,Fort,1732,2.0,4.4,50,Yes,No weekly off (open all week),Historical,Yes,1.2,All,explicit_none,Shaniwar Wada,None
+ATT_125,Western,Maharashtra,Aurangabad,Ajanta Caves,Cave,200,3.0,4.6,30,Yes,Monday,Historical,Yes,0.21,Afternoon,specified_day,Ajanta Caves,None
+ATT_126,Western,Maharashtra,Nashik,Sula Vineyards,Vineyard,1999,2.0,4.1,300,Yes,No weekly off (open all week),Recreational,Yes,0.1,Afternoon,explicit_none,Sula Vineyards,None
+ATT_127,Western,Maharashtra,Shirdi,Sai Baba Temple,Temple,1922,1.5,4.7,0,Yes,No weekly off (open all week),Religious,No,0.69,All,explicit_none,Sai Baba Temple,None
+ATT_128,Western,Maharashtra,Alibaug,Alibaug Beach,Beach,Not available in dataset,1.5,4.2,0,Yes,No weekly off (open all week),Recreational,Yes,0.05,Evening,explicit_none,Alibaug Beach,establishment_year
+ATT_129,Western,Maharashtra,Ratnagiri,Ganapatipule Temple,Temple,1600,1.0,4.7,0,No,No weekly off (open all week),Religious,No,0.1,All,explicit_none,Ganapatipule Temple,None
+ATT_130,Western,Maharashtra,Nagpur,Deekshabhoomi,Monument,2001,1.0,4.5,0,Yes,No weekly off (open all week),Religious,Yes,0.11,Afternoon,explicit_none,Deekshabhoomi,None
+ATT_131,Western,Maharashtra,Kolhapur,Mahalakshmi Temple,Temple,700,1.0,4.8,0,Yes,No weekly off (open all week),Religious,No,0.9,All,explicit_none,Mahalakshmi Temple,None
+ATT_132,Western,Maharashtra,Lonavala,Karla Caves,Cave,200,1.5,4.4,25,Yes,Not available in dataset,Historical,Yes,0.27,Afternoon,ambiguous_yes_unspecified_day,Karla Caves,weekly_off
+ATT_133,Western,Maharashtra,Tarkarli,Tarkarli Beach,Beach,Not available in dataset,2.0,4.6,0,No,No weekly off (open all week),Recreational,Yes,0.065,Evening,explicit_none,Tarkarli Beach,establishment_year
+ATT_134,Western,Maharashtra,Satara,Kaas Plateau,Valley,Not available in dataset,2.0,4.4,300,No,No weekly off (open all week),Nature,Yes,0.05,Afternoon,explicit_none,Kaas Plateau,establishment_year
+ATT_135,Western,Maharashtra,Matheran,Echo Point,Viewpoint,1828,1.5,4.4,0,Yes,No weekly off (open all week),Nature,Yes,0.02,Morning,explicit_none,Echo Point,None
+ATT_136,Western,Maharashtra,Ajanta,Ellora Caves,Cave,600,3.0,4.7,30,Yes,Tuesday,Historical,Yes,0.49,Afternoon,specified_day,Ellora Caves,None
+ATT_137,Central,Madhya Pradesh,Khajuraho,Khajuraho Group of Monuments,Temples,-850,2.0,4.7,40,No,No weekly off (open all week),Cultural,Yes,0.09,Afternoon,explicit_none,Khajuraho Group of Monuments,None
+ATT_138,Central,Madhya Pradesh,Bhopal,Sanchi Stupa,Monument,-300,1.5,4.7,30,Yes,No weekly off (open all week),Historical,Yes,0.01,Afternoon,explicit_none,Sanchi Stupa,None
+ATT_139,Central,Madhya Pradesh,Indore,Rajwada Palace,Palace,1747,1.0,4.4,10,Yes,No weekly off (open all week),Historical,Yes,0.63,Afternoon,explicit_none,Rajwada Palace,None
+ATT_140,Central,Madhya Pradesh,Gwalior,Gwalior Fort,Fort,900,2.5,4.5,75,Yes,No weekly off (open all week),Historical,Yes,0.4,Morning,explicit_none,Gwalior Fort,None
+ATT_141,Central,Madhya Pradesh,Ujjain,Mahakaleshwar Jyotirlinga,Temple,-3500,1.5,4.8,0,Yes,No weekly off (open all week),Religious,No,1.2,All,explicit_none,Mahakaleshwar Jyotirlinga,None
+ATT_142,Central,Madhya Pradesh,Jabalpur,Dhuandhar Falls,Waterfall,Not available in dataset,1.0,4.5,0,No,No weekly off (open all week),Nature,Yes,0.01,Morning,explicit_none,Dhuandhar Falls,establishment_year
+ATT_143,Central,Madhya Pradesh,Pachmarhi,Bee Falls,Waterfall,Not available in dataset,1.5,4.6,15,No,No weekly off (open all week),Nature,Yes,0.065,Morning,explicit_none,Bee Falls,establishment_year
+ATT_144,Central,Madhya Pradesh,Kanha,Kanha National Park,Wildlife Sanctuary,1955,3.0,4.5,100,No,No weekly off (open all week),Wildlife,Yes,0.1,Morning,explicit_none,Kanha National Park,None
+ATT_145,Central,Madhya Pradesh,Bandhavgarh,Bandhavgarh National Park,National Park,1968,3.0,4.5,50,No,No weekly off (open all week),Wildlife,Yes,0.05,Morning,explicit_none,Bandhavgarh National Park,None
+ATT_146,Central,Madhya Pradesh,Orchha,Orchha Fort,Fort,1500,1.5,4.8,10,No,No weekly off (open all week),Historical,Yes,0.1,Afternoon,explicit_none,Orchha Fort,None
+ATT_147,Central,Madhya Pradesh,Mandu,Jahaz Mahal,Site,1500,1.0,3.9,50,No,No weekly off (open all week),Historical,Yes,0.03,Afternoon,explicit_none,Jahaz Mahal,None
+ATT_148,Central,Madhya Pradesh,Bhimbetka,Bhimbetka Rock Shelters,Prehistoric Site,1958,2.0,4.6,25,No,No weekly off (open all week),Archaeological,Yes,0.07,Afternoon,explicit_none,Bhimbetka Rock Shelters,None
+ATT_149,Central,Madhya Pradesh,Amarkantak,Narmada Udgam Temple,Temple,1200,1.0,4.4,0,No,No weekly off (open all week),Religious,Yes,0.01,All,explicit_none,Narmada Udgam Temple,None
+ATT_150,Central,Madhya Pradesh,Chitrakoot,Chitrakoot Falls,Waterfall,Not available in dataset,1.5,4.4,0,No,No weekly off (open all week),Nature,Yes,0.1,Morning,explicit_none,Chitrakoot Falls,establishment_year
+ATT_151,Northern,Himachal Pradesh,Shimla,The Ridge,Scenic Point,Not available in dataset,1.0,4.7,0,Yes,No weekly off (open all week),Recreational,Yes,0.03,Morning,explicit_none,The Ridge,establishment_year
+ATT_152,Northern,Himachal Pradesh,Manali,Solang Valley,Valley,Not available in dataset,2.0,4.1,0,No,No weekly off (open all week),Adventure,Yes,0.05,Morning,explicit_none,Solang Valley,establishment_year
+ATT_153,Northern,Himachal Pradesh,dalhousie,Dalai Lama Temple,Temple,1959,1.5,4.7,0,Yes,No weekly off (open all week),Religious,No,0.15,All,explicit_none,Dalai Lama Temple,None
+ATT_154,Northern,Himachal Pradesh,Dalhousie,Khajjiar Lake,Lake,Not available in dataset,1.5,4.5,0,No,No weekly off (open all week),Nature,Yes,0.1,Morning,explicit_none,Khajjiar Lake,establishment_year
+ATT_155,Northern,Himachal Pradesh,Spiti Valley,Key Monastery,Monastery,1100,1.0,4.8,0,No,No weekly off (open all week),Religious,Yes,0.025,Morning,explicit_none,Key Monastery,None
+ATT_156,Northern,Himachal Pradesh,Kullu,Great Himalayan National Park,National Park,1984,3.0,4.5,50,No,No weekly off (open all week),Wildlife,Yes,0.2,All,explicit_none,Great Himalayan National Park,None
+ATT_157,Northern,Himachal Pradesh,Chamba,Chamera Lake,Lake,Not available in dataset,2.0,4.4,0,No,No weekly off (open all week),Recreational,Yes,0.01,Morning,explicit_none,Chamera Lake,establishment_year
+ATT_158,Northern,Himachal Pradesh,Kinnaur,Sangla Valley,Valley,Not available in dataset,2.0,4.5,0,No,No weekly off (open all week),Nature,Yes,0.01,Morning,explicit_none,Sangla Valley,establishment_year
+ATT_159,Northern,Himachal Pradesh,Kangra,Kangra Fort,Fort,400,2.0,4.4,150,Yes,No weekly off (open all week),Historical,Yes,0.1,All,explicit_none,Kangra Fort,None
+ATT_160,Northern,Himachal Pradesh,Palampur,Tea Gardens,Tea Plantation,1950,1.5,4.6,0,Yes,No weekly off (open all week),Agricultural,Yes,0.015,Morning,explicit_none,Tea Gardens,None
+ATT_161,Northern,Himachal Pradesh,Mandi,Prashar Lake,Lake,1400,1.5,4.6,0,No,No weekly off (open all week),Nature,Yes,0.01,Morning,explicit_none,Prashar Lake,None
+ATT_162,Northern,Himachal Pradesh,Bir Billing,Paragliding Site,Adventure Sport,2005,2.0,4.8,2500,No,No weekly off (open all week),Adventure,Yes,0.01,All,explicit_none,Paragliding Site,None
+ATT_163,Northern,Himachal Pradesh,McLeod Ganj,Triund Trek,Trekking,Not available in dataset,5.0,4.8,0,Yes,No weekly off (open all week),Adventure,Yes,0.01,Morning,explicit_none,Triund Trek,establishment_year
+ATT_164,Northern,Himachal Pradesh,Manikaran,Manikaran Sahib,Gurudwara,1980,1.0,4.6,0,No,No weekly off (open all week),Religious,Yes,1.3,Morning,explicit_none,Manikaran Sahib,None
+ATT_165,Northern,Himachal Pradesh,Narkanda,Hatu Peak,Viewpoint,Not available in dataset,2.0,4.5,0,Yes,No weekly off (open all week),Nature,Yes,1.1,All,explicit_none,Hatu Peak,establishment_year
+ATT_166,Northern,Himachal Pradesh,Barot,Barot Valley,Valley,Not available in dataset,2.0,4.7,0,No,No weekly off (open all week),Nature,Yes,1.2,Morning,explicit_none,Barot Valley,establishment_year
+ATT_167,Northern,Himachal Pradesh,Shoja,Serolsar Lake,Lake,Not available in dataset,2.5,4.4,0,No,No weekly off (open all week),Nature,Yes,0.9,Morning,explicit_none,Serolsar Lake,establishment_year
+ATT_168,Northern,Himachal Pradesh,Kufri,Kufri Fun World,Ski Resort,1975,5.0,3.8,1500,Yes,No weekly off (open all week),Recreational,Yes,0.1,All,explicit_none,Kufri Fun World,None
+ATT_169,Northern,Uttarakhand,Nainital,Naini Lake,Lake,Not available in dataset,1.5,4.2,0,Yes,No weekly off (open all week),Nature,Yes,0.01,Morning,explicit_none,Naini Lake,establishment_year
+ATT_170,Northern,Uttarakhand,Rishikesh,Laxman Jhula,Suspension Bridge,1939,1.0,4.4,0,Yes,No weekly off (open all week),Cultural,Yes,0.03,Morning,explicit_none,Laxman Jhula,None
+ATT_171,Northern,Uttarakhand,Haridwar,Har Ki Pauri,Ghat,Not available in dataset,1.0,4.5,0,Yes,No weekly off (open all week),Religious,Yes,0.025,All,explicit_none,Har Ki Pauri,establishment_year
+ATT_172,Northern,Uttarakhand,Dehradun,Robber's Cave,Cave,Not available in dataset,1.5,4.5,25,Yes,No weekly off (open all week),Nature,Yes,0.01,Morning,explicit_none,Robber's Cave,establishment_year
+ATT_173,Northern,Uttarakhand,Mussoorie,Kempty Falls,Waterfall,Not available in dataset,1.5,4.2,15,Yes,No weekly off (open all week),Nature,Yes,0.55,Morning,explicit_none,Kempty Falls,establishment_year
+ATT_174,Northern,Uttarakhand,Auli,Auli Ski Resort,Ski Resort,1990,3.0,4.5,0,No,No weekly off (open all week),Adventure,Yes,0.01,Morning,explicit_none,Auli Ski Resort,None
+ATT_175,Northern,Uttarakhand,Badrinath,Badrinath Temple,Temple,-820,1.0,4.8,0,No,No weekly off (open all week),Religious,No,0.29,All,explicit_none,Badrinath Temple,None
+ATT_176,Northern,Uttarakhand,Almora,Binsar Wildlife Sanctuary,Wildlife Sanctuary,1988,2.0,4.3,150,No,No weekly off (open all week),Wildlife,Yes,0.01,All,explicit_none,Binsar Wildlife Sanctuary,None
+ATT_177,Northern,Uttarakhand,Ranikhet,Chaubatia Gardens,Orchard,1868,1.0,4.0,50,No,No weekly off (open all week),Recreational,Yes,0.025,All,explicit_none,Chaubatia Gardens,None
+ATT_178,Northern,Uttarakhand,Jim Corbett,Jim Corbett National Park,National Park,1936,3.0,4.4,100,Yes,No weekly off (open all week),Wildlife,Yes,0.3,All,explicit_none,Jim Corbett National Park,None
+ATT_179,Northern,Uttarakhand,Uttarkashi,Gangotri Temple,Temple,1751,1.0,4.8,0,No,No weekly off (open all week),Religious,No,0.05,All,explicit_none,Gangotri Temple,None
+ATT_180,Northern,Uttarakhand,Chopta,Tungnath Temple,Temple,751,2.0,4.8,0,No,No weekly off (open all week),Religious,No,0.09,All,explicit_none,Tungnath Temple,None
+ATT_181,Northern,Uttarakhand,Joshimath,Valley of Flowers,National Park,1982,5.0,4.7,150,No,No weekly off (open all week),Nature,Yes,0.035,Morning,explicit_none,Valley of Flowers,None
+ATT_182,Central,Uttar Pradesh,Agra,Taj Mahal,Mausoleum,1632,2.0,4.6,50,Yes,Friday,Historical,Yes,2.25,Morning,specified_day,Taj Mahal,None
+ATT_183,Central,Uttar Pradesh,Varanasi,Kashi Vishwanath Temple,Temple,Not available in dataset,1.0,4.7,0,Yes,No weekly off (open all week),Religious,No,0.9,All,explicit_none,Kashi Vishwanath Temple,establishment_year
+ATT_184,Central,Uttar Pradesh,Lucknow,Bara Imambara,Monument,1784,1.5,4.4,50,Yes,Monday,Historical,No,0.45,All,specified_day,Bara Imambara,None
+ATT_185,Central,Uttar Pradesh,Mathura,Krishna Janmabhoomi,Temple,Not available in dataset,1.0,4.7,0,Yes,No weekly off (open all week),Religious,No,0.13,All,explicit_none,Krishna Janmabhoomi,establishment_year
+ATT_186,Central,Uttar Pradesh,Ayodhya,Ram Janmabhoomi,Religious Site,Not available in dataset,1.0,4.8,0,Yes,No weekly off (open all week),Religious,No,0.025,All,explicit_none,Ram Janmabhoomi,establishment_year
+ATT_187,Central,Uttar Pradesh,Vrindavan,Banke Bihari Temple,Temple,1864,1.0,4.8,0,Yes,No weekly off (open all week),Religious,No,0.37,All,explicit_none,Banke Bihari Temple,None
+ATT_188,Central,Uttar Pradesh,Allahabad,Triveni Sangam,Confluence,Not available in dataset,1.0,4.5,0,Yes,No weekly off (open all week),Religious,Yes,0.09,Morning,explicit_none,Triveni Sangam,establishment_year
+ATT_189,Central,Uttar Pradesh,Jhansi,Jhansi Fort,Fort,1613,1.5,4.4,15,Yes,No weekly off (open all week),Historical,Yes,0.25,All,explicit_none,Jhansi Fort,None
+ATT_190,Central,Uttar Pradesh,Sarnath,Dhamek Stupa,Monument,-500,1.0,4.6,5,Yes,No weekly off (open all week),Historical,Yes,0.065,All,explicit_none,Dhamek Stupa,None
+ATT_191,Central,Uttar Pradesh,Fatehpur Sikri,Buland Darwaza,Monument,1571,2.0,4.4,40,Yes,No weekly off (open all week),Historical,Yes,0.07,Afternoon,explicit_none,Buland Darwaza,None
+ATT_192,Central,Uttar Pradesh,Noida,Okhla Bird Sanctuary,Bird Sanctuary,1990,1.5,4.3,30,Yes,No weekly off (open all week),Wildlife,Yes,0.035,All,explicit_none,Okhla Bird Sanctuary,None
+ATT_193,Central,Uttar Pradesh,Aligarh,Aligarh Fort,Fort,1524,1.0,4.1,20,Yes,No weekly off (open all week),Historical,Yes,0.0165,Afternoon,explicit_none,Aligarh Fort,None
+ATT_194,Central,Uttar Pradesh,Meerut,Augarnath Temple,Temple,Not available in dataset,1.0,4.8,0,Yes,No weekly off (open all week),Religious,No,0.045,All,explicit_none,Augarnath Temple,establishment_year
+ATT_195,Central,Uttar Pradesh,Kanpur,Allen Forest Zoo,Zoo,1971,2.0,4.2,150,Yes,Monday,Wildlife,Yes,0.21,All,specified_day,Allen Forest Zoo,None
+ATT_196,Northern,Jammu and Kashmir,Srinagar,Dal Lake,Lake,Not available in dataset,2.0,4.6,0,Yes,No weekly off (open all week),Nature,Yes,0.15,Morning,explicit_none,Dal Lake,establishment_year
+ATT_197,Northern,Ladakh,Leh,Pangong Tso,Lake,Not available in dataset,2.0,4.9,20,Yes,No weekly off (open all week),Nature,Yes,0.15,Morning,explicit_none,Pangong Tso,establishment_year
+ATT_198,Northern,Jammu and Kashmir,Pahalgam,Betaab Valley,Valley,Not available in dataset,2.0,4.6,100,No,No weekly off (open all week),Nature,Yes,0.11,All,explicit_none,Betaab Valley,establishment_year
+ATT_199,Northern,Jammu and Kashmir,Jammu,Vaishno Devi,Temple,Not available in dataset,5.0,4.7,0,Yes,No weekly off (open all week),Religious,No,0.55,All,explicit_none,Vaishno Devi,establishment_year
+ATT_200,Northern,Jammu and Kashmir,Udhampur,Patnitop Height,Hill,Not available in dataset,2.0,4.1,0,No,No weekly off (open all week),Recreational,Yes,0.01,All,explicit_none,Patnitop Height,establishment_year
+ATT_201,Northern,Jammu and Kashmir,Anantnag,Amarnath Cave,Temple,Not available in dataset,6.0,4.5,0,No,No weekly off (open all week),Religious,Yes,0.11,All,explicit_none,Amarnath Cave,establishment_year
+ATT_202,Northern,Ladakh,Leh,Thiksey Monastery,Monastery,1430,1.5,4.7,20,Yes,No weekly off (open all week),Religious,No,0.05,All,explicit_none,Thiksey Monastery,None
+ATT_203,Northern,Ladakh,Nubra Valley,Nubra Valley,Valley,Not available in dataset,2.0,4.5,0,No,No weekly off (open all week),Nature,Yes,0.1,All,explicit_none,Nubra Valley,establishment_year
+ATT_204,Northern,Ladakh,Kargil,Kargil War Memorial,War Memorial,24,1.0,4.8,0,No,No weekly off (open all week),Historical,Yes,0.011,All,explicit_none,Kargil War Memorial,None
+ATT_205,Northern,Ladakh,Diskit,Diskit Monastery,Monastery,1351,1.0,4.7,20,No,No weekly off (open all week),Religious,No,0.015,Morning,explicit_none,Diskit Monastery,None
+ATT_206,Northern,Jammu and Kashmir,Kishtwar,Kishtwar National Park,National Park,1981,3.0,4.3,100,No,No weekly off (open all week),Wildlife,Yes,0.01,All,explicit_none,Kishtwar National Park,None
+ATT_207,Northern,Ladakh,Hemis,Hemis National Park,National Park,1981,4.0,4.4,20,No,No weekly off (open all week),Wildlife,Yes,0.02,All,explicit_none,Hemis National Park,None
+ATT_208,Northern,Ladakh,Dras,Dras War Memorial,War Memorial,Not available in dataset,1.0,4.8,0,No,No weekly off (open all week),Historical,Yes,0.012,All,explicit_none,Dras War Memorial,establishment_year
+ATT_209,Northern,Ladakh,Leh,Magnetic Hill,Gravity Hill,Not available in dataset,0.5,3.7,0,Yes,No weekly off (open all week),Nature,Yes,0.1,All,explicit_none,Magnetic Hill,establishment_year
+ATT_210,Northern,Ladakh,Leh,Khardung La Pass,Hill,Not available in dataset,1.0,4.5,0,Yes,No weekly off (open all week),Adventure,Yes,0.05,Afternoon,explicit_none,Khardung La Pass,establishment_year
+ATT_211,Central,Uttar Pradesh,Vrindavan,Prem Mandir,Temple,2012,1.5,4.8,0,Yes,No weekly off (open all week),Religious,Yes,0.49,Evening,explicit_none,Prem Mandir,None
+ATT_212,Central,Uttar Pradesh,Porbandar,Kirti Mandir,Memorial,1950,1.0,4.8,0,Yes,No weekly off (open all week),Historical,Yes,0.03,Morning,explicit_none,Kirti Mandir,None
+ATT_213,Central,Uttar Pradesh,Mathura,Nand Gaon,Village,Not available in dataset,1.0,4.1,0,Yes,No weekly off (open all week),Cultural,Yes,0.01,Morning,explicit_none,Nand Gaon,establishment_year
+ATT_214,Central,Uttar Pradesh,Mathura,Barsana Mandir,Temple,Not available in dataset,1.0,4.8,0,Yes,No weekly off (open all week),Religious,Yes,0.1,Morning,explicit_none,Barsana Mandir,establishment_year
+ATT_215,Eastern,West Bengal,Darjeeling,Tiger Hill,Sunrise Point,Not available in dataset,1.0,4.5,0,No,No weekly off (open all week),Nature,Yes,0.025,All,explicit_none,Tiger Hill,establishment_year
+ATT_216,Eastern,West Bengal,Siliguri,Jaldapara National Park,Wildlife Sanctuary,1941,3.0,4.4,250,Yes,No weekly off (open all week),Wildlife,Yes,0.035,All,explicit_none,Jaldapara National Park,None
+ATT_217,Eastern,West Bengal,Sundarbans,Sundarbans National Park,National Park,1984,4.0,4.4,60,No,No weekly off (open all week),Wildlife,Yes,0.065,All,explicit_none,Sundarbans National Park,None
+ATT_218,Eastern,West Bengal,Digha,Digha Beach,Beach,Not available in dataset,1.5,4.5,0,No,No weekly off (open all week),Recreational,Yes,0.09,Morning,explicit_none,Digha Beach,establishment_year
+ATT_219,Eastern,West Bengal,Murshidabad,Hazarduari Palace,Palace,1837,1.5,4.5,10,Yes,Friday,Historical,Yes,0.18,Morning,specified_day,Hazarduari Palace,None
+ATT_220,Eastern,West Bengal,Bolpur,Kankalitala Temple,Temple,Not available in dataset,0.5,4.7,0,Yes,No weekly off (open all week),Religious,No,0.045,All,explicit_none,Kankalitala Temple,establishment_year
+ATT_221,Eastern,West Bengal,Hooghly,Hangseswari Temple,Temple,1814,0.5,4.6,0,Yes,No weekly off (open all week),Architectural,No,0.07,All,explicit_none,Hangseswari Temple,None
+ATT_222,Eastern,West Bengal,Jalpaiguri,Gorumara National Park,National Park,1949,3.0,4.4,100,Yes,No weekly off (open all week),Wildlife,Yes,0.07,All,explicit_none,Gorumara National Park,None
+ATT_223,Eastern,West Bengal,Cooch Behar,Cooch Behar Palace,Palace,1887,1.0,4.5,20,Yes,Friday,Historical,Yes,0.09,All,specified_day,Cooch Behar Palace,None
+ATT_224,Eastern,West Bengal,Purulia,Ayodhya Hills,Hill,Not available in dataset,2.5,4.5,0,No,No weekly off (open all week),Nature,Yes,0.15,All,explicit_none,Ayodhya Hills,establishment_year
+ATT_225,Eastern,Odisha,Puri,Jagannath Temple,Temple,12th century,2.0,4.7,0,Yes,No weekly off (open all week),Religious,No,1.0,All,explicit_none,Jagannath Temple,None
+ATT_226,Eastern,Odisha,Konark,Sun Temple,Temple,1250,1.5,4.7,40,Yes,No weekly off (open all week),Historical,Yes,0.83,All,explicit_none,Sun Temple,None
+ATT_227,Eastern,Odisha,Bhubaneswar,Lingaraj Temple,Temple,11th century,1.0,4.6,0,Yes,No weekly off (open all week),Religious,No,0.35,All,explicit_none,Lingaraj Temple,None
+ATT_228,Eastern,Odisha,Rourkela,Khandadhar Waterfall,Waterfall,Not available in dataset,1.5,4.5,0,No,No weekly off (open all week),Nature,Yes,1.2,All,explicit_none,Khandadhar Waterfall,establishment_year
+ATT_229,Eastern,Odisha,Cuttack,Barabati Fort,Fort,-987,1.0,4.5,0,Yes,No weekly off (open all week),Historical,Yes,0.13,All,explicit_none,Barabati Fort,None
+ATT_230,Eastern,Odisha,Sambalpur,Hirakud Dam,Dam,1957,1.0,4.5,0,No,No weekly off (open all week),Engineering Marvel,Yes,0.01,All,explicit_none,Hirakud Dam,None
+ATT_231,Eastern,Odisha,Chilika,Chilika Lake,Lake,Not available in dataset,2.0,3.9,0,Yes,No weekly off (open all week),Nature,Yes,0.1,Morning,explicit_none,Chilika Lake,establishment_year
+ATT_232,Eastern,Odisha,Berhampur,Tara Tarini Temple,Temple,Ancient,1.0,4.6,0,Yes,No weekly off (open all week),Religious,No,0.01,All,explicit_none,Tara Tarini Temple,None
+ATT_233,Eastern,Odisha,Keonjhar,Badaghagara Waterfall,Waterfall,Not available in dataset,1.0,4.3,0,No,No weekly off (open all week),Nature,Yes,0.018,Morning,explicit_none,Badaghagara Waterfall,establishment_year
+ATT_234,Eastern,Odisha,Balasore,Chandipur Beach,Beach,Not available in dataset,1.5,4.2,0,Yes,No weekly off (open all week),Recreational,Yes,0.014,Morning,explicit_none,Chandipur Beach,establishment_year
+ATT_235,Eastern,Odisha,Kendujhar,Sanaghagara Waterfall,Waterfall,Not available in dataset,1.0,4.4,0,No,No weekly off (open all week),Nature,Yes,0.055,All,explicit_none,Sanaghagara Waterfall,establishment_year
+ATT_236,Southern,Tamil Nadu,Chennai,Marina Beach,Beach,Not available in dataset,1.5,3.9,0,Yes,No weekly off (open all week),Recreational,Yes,0.1,Morning,explicit_none,Marina Beach,establishment_year
+ATT_237,Southern,Tamil Nadu,Madurai,Meenakshi Amman Temple,Temple,6th century AD,2.0,4.7,0,Yes,No weekly off (open all week),Religious,No,0.65,All,explicit_none,Meenakshi Amman Temple,None
+ATT_238,Southern,Tamil Nadu,Rameswaram,Ramanathaswamy Temple,Temple,12th century,1.5,4.6,0,No,No weekly off (open all week),Religious,No,0.01,All,explicit_none,Ramanathaswamy Temple,None
+ATT_239,Southern,Tamil Nadu,Kanyakumari,Vivekananda Rock Memorial,Memorial,1970,1.0,4.6,20,Yes,No weekly off (open all week),Historical,No,0.47,Morning,explicit_none,Vivekananda Rock Memorial,None
+ATT_240,Southern,Tamil Nadu,Ooty,Ooty Lake,Lake,1824,1.0,4.1,10,Yes,No weekly off (open all week),Recreational,Yes,0.61,Morning,explicit_none,Ooty Lake,None
+ATT_241,Southern,Tamil Nadu,Coimbatore,Marudamalai Temple,Temple,12th century,1.0,4.7,0,Yes,No weekly off (open all week),Religious,No,0.3,All,explicit_none,Marudamalai Temple,None
+ATT_242,Southern,Tamil Nadu,Kodaikanal,Kodaikanal Lake,Lake,1863,2.0,3.9,0,No,No weekly off (open all week),Recreational,Yes,0.1,Morning,explicit_none,Kodaikanal Lake,None
+ATT_243,Southern,Tamil Nadu,Thanjavur,Brihadeeswarar Temple,Temple,110,1.5,4.8,0,Yes,No weekly off (open all week),Religious,No,0.35,All,explicit_none,Brihadeeswarar Temple,None
+ATT_244,Southern,Tamil Nadu,Mahabalipuram,Shore Temple,Temple,7th century,1.0,4.6,40,Yes,No weekly off (open all week),Historical,No,0.09,All,explicit_none,Shore Temple,None
+ATT_245,Southern,Tamil Nadu,Yercaud,Yercaud Lake,Lake,Not available in dataset,1.0,4.2,0,No,No weekly off (open all week),Recreational,Yes,0.019,Morning,explicit_none,Yercaud Lake,establishment_year
+ATT_246,Southern,Tamil Nadu,Tirunelveli,Nellaiappar Temple,Temple,7th century,1.0,4.6,0,Yes,No weekly off (open all week),Religious,No,0.16,All,explicit_none,Nellaiappar Temple,None
+ATT_247,Southern,Tamil Nadu,Chidambaram,Nataraja Temple,Temple,10th century,1.0,4.7,0,Yes,No weekly off (open all week),Religious,No,0.28,All,explicit_none,Nataraja Temple,None
+ATT_248,Southern,Andhra Pradesh,Vijayawada,Kanaka Durga Temple,Temple,Not available in dataset,1.0,4.7,0,Yes,No weekly off (open all week),Religious,No,0.44,All,explicit_none,Kanaka Durga Temple,establishment_year
+ATT_249,Southern,Andhra Pradesh,Visakhapatnam,Rishikonda Beach,Beach,Not available in dataset,1.5,4.5,0,Yes,No weekly off (open all week),Recreational,Yes,0.39,Morning,explicit_none,Rishikonda Beach,establishment_year
+ATT_250,Southern,Andhra Pradesh,Srisailam,Mallikarjuna Swamy Temple,Temple,14th century,1.0,4.7,0,No,No weekly off (open all week),Religious,No,0.49,All,explicit_none,Mallikarjuna Swamy Temple,None
+ATT_251,Southern,Andhra Pradesh,Rajahmundry,Papikondalu,Hill,Not available in dataset,2.0,4.3,0,Yes,No weekly off (open all week),Nature,Yes,0.032,All,explicit_none,Papikondalu,establishment_year
+ATT_252,Southern,Andhra Pradesh,Anantapur,Lepakshi,Site,16th century,1.5,4.6,0,No,No weekly off (open all week),Historical,Yes,0.075,All,explicit_none,Lepakshi,None
+ATT_253,Southern,Andhra Pradesh,Kurnool,Belum Caves,Cave,Not available in dataset,1.5,4.4,65,Yes,No weekly off (open all week),Natural Wonder,Yes,0.11,Afternoon,explicit_none,Belum Caves,establishment_year
+ATT_254,Southern,Andhra Pradesh,Amravati,Amaravathi Temple,Temple,Not available in dataset,1.0,4.7,0,Yes,No weekly off (open all week),Religious,No,0.041,All,explicit_none,Amaravathi Temple,establishment_year
+ATT_255,Southern,Andhra Pradesh,Guntur,Uppalapadu Bird Sanctuary,Bird Sanctuary,Not available in dataset,1.0,4.4,10,Yes,No weekly off (open all week),Wildlife,Yes,0.7,All,explicit_none,Uppalapadu Bird Sanctuary,establishment_year
+ATT_256,Southern,Andhra Pradesh,Kadapa,Gandikota Fort,Fort,12th century,1.5,4.5,0,No,No weekly off (open all week),Historical,Yes,0.015,Morning,explicit_none,Gandikota Fort,None
+ATT_257,Southern,Andhra Pradesh,Puttaparthi,Prasanthi Nilayam,Spiritual Center,1950,1.0,4.7,0,Yes,No weekly off (open all week),Religious,Yes,0.12,All,explicit_none,Prasanthi Nilayam,None
+ATT_258,Southern,Andhra Pradesh,Vizianagaram,Simhachalam Temple,Temple,198,1.0,4.7,0,Yes,No weekly off (open all week),Religious,No,0.59,All,explicit_none,Simhachalam Temple,None
+ATT_259,Southern,Andhra Pradesh,Visakhapatnam,Kailasagiri,Hill,Not available in dataset,2.0,4.5,0,Yes,No weekly off (open all week),Recreational,Yes,0.019,All,explicit_none,Kailasagiri,establishment_year
+ATT_260,Southern,Andhra Pradesh,Visakhapatnam,Submarine Museum,Museum,22,1.0,4.6,40,Yes,No weekly off (open all week),Historical,Yes,0.49,All,explicit_none,Submarine Museum,None
+ATT_261,Southern,Andhra Pradesh,Visakhapatnam,Borra Caves,Cave,Not available in dataset,2.0,4.5,60,No,No weekly off (open all week),Natural Wonder,Yes,0.31,Afternoon,explicit_none,Borra Caves,establishment_year
+ATT_262,Southern,Andhra Pradesh,Visakhapatnam,War Memorial,War Memorial,Not available in dataset,1.0,4.6,0,Yes,No weekly off (open all week),Historical,Yes,0.059,All,explicit_none,War Memorial,establishment_year
+ATT_263,Southern,Andhra Pradesh,Visakhapatnam,Indira Gandhi Zoological Park,Zoo,1977,2.0,4.1,20,Yes,Monday,Wildlife,Yes,0.25,Afternoon,specified_day,Indira Gandhi Zoological Park,None
+ATT_264,Southern,Andhra Pradesh,Visakhapatnam,Matsyadarshini Aquarium,Aquarium,Not available in dataset,1.0,3.8,20,Yes,No weekly off (open all week),Recreational,Yes,0.03,All,explicit_none,Matsyadarshini Aquarium,establishment_year
+ATT_265,Southern,Andhra Pradesh,Visakhapatnam,Visakha Museum,Museum,1991,1.0,4.3,10,Yes,No weekly off (open all week),Cultural,Yes,0.065,All,explicit_none,Visakha Museum,None
+ATT_266,Eastern,Sikkim,Gangtok,Nathula Pass,Hill,Not available in dataset,2.0,4.3,20,Yes,No weekly off (open all week),Historical,Yes,0.15,Afternoon,explicit_none,Nathula Pass,establishment_year
+ATT_267,Eastern,Sikkim,Pelling,Pemayangtse Monastery,Monastery,1705,1.0,4.6,20,No,No weekly off (open all week),Religious,No,0.015,Morning,explicit_none,Pemayangtse Monastery,None
+ATT_268,Eastern,Sikkim,Namchi,Char Dham,Religious Complex,211,2.0,4.7,50,Yes,No weekly off (open all week),Religious,No,0.12,All,explicit_none,Char Dham,None
+ATT_269,Eastern,Sikkim,Gangtok,Rumtek Monastery,Monastery,1960s,1.0,4.6,10,Yes,No weekly off (open all week),Religious,No,0.035,Morning,explicit_none,Rumtek Monastery,None
+ATT_270,Eastern,Sikkim,Ravangla,Buddha Park,Park,213,1.0,4.8,50,Yes,No weekly off (open all week),Cultural,Yes,0.1,All,explicit_none,Buddha Park,None
+ATT_271,Eastern,Sikkim,Gangtok,Baba Harbhajan Singh Temple,Temple,1967,1.0,4.7,0,Yes,No weekly off (open all week),Religious,No,0.075,All,explicit_none,Baba Harbhajan Singh Temple,None
+ATT_272,Eastern,Sikkim,Gangtok,Tsomgo Lake,Lake,Not available in dataset,2.0,4.5,0,Yes,No weekly off (open all week),Nature,Yes,0.15,Morning,explicit_none,Tsomgo Lake,establishment_year
+ATT_273,North Eastern,Assam,Guwahati,Kamakhya Temple,Temple,Not available in dataset,2.0,4.6,0,Yes,No weekly off (open all week),Religious,No,0.21,All,explicit_none,Kamakhya Temple,establishment_year
+ATT_274,North Eastern,Assam,Kaziranga,Kaziranga National Park,National Park,1905,3.0,4.5,650,No,No weekly off (open all week),Wildlife,No,0.068,Morning,explicit_none,Kaziranga National Park,None
+ATT_275,North Eastern,Assam,Guwahati,Umananda Island,Island,Not available in dataset,1.0,4.1,0,Yes,No weekly off (open all week),Nature,Yes,0.01,Morning,explicit_none,Umananda Island,establishment_year
+ATT_276,North Eastern,Assam,Sivasagar,Sivasagar Sivadol,Temple,1734,1.0,4.7,0,No,No weekly off (open all week),Historical,Yes,0.065,All,explicit_none,Sivasagar Sivadol,None
+ATT_277,North Eastern,Assam,Majuli,Majuli Island,River Island,Not available in dataset,2.0,4.7,0,No,No weekly off (open all week),Cultural,Yes,0.01,Morning,explicit_none,Majuli Island,establishment_year
+ATT_278,North Eastern,Assam,Manas,Manas National Park,National Park,1990,3.0,4.6,500,No,No weekly off (open all week),Wildlife,Yes,0.19,Morning,explicit_none,Manas National Park,None
+ATT_279,North Eastern,Assam,Hajo,Hayagriva Madhava Temple,Temple,Not available in dataset,1.0,4.5,0,No,No weekly off (open all week),Religious,Yes,0.9,All,explicit_none,Hayagriva Madhava Temple,establishment_year
+ATT_280,North Eastern,Assam,Guwahati,Pobitora Wildlife Sanctuary,Wildlife Sanctuary,1987,2.0,4.4,500,Yes,No weekly off (open all week),Wildlife,Yes,0.037,All,explicit_none,Pobitora Wildlife Sanctuary,None
+ATT_281,North Eastern,Arunachal Pradesh,Tawang,Tawang Monastery,Monastery,1680,2.0,4.7,0,No,No weekly off (open all week),Religious,No,0.032,Morning,explicit_none,Tawang Monastery,None
+ATT_282,North Eastern,Tripura,Agartala,Ujjayanta Palace,Palace,1901,1.5,4.5,10,Yes,Monday,Historical,Yes,0.035,All,specified_day,Ujjayanta Palace,None
+ATT_283,North Eastern,Tripura,Dumboor,Dumboor Lake,Lake,Not available in dataset,1.0,4.5,0,No,No weekly off (open all week),Nature,Yes,0.01,Morning,explicit_none,Dumboor Lake,establishment_year
+ATT_284,North Eastern,Tripura,Unakoti,Unakoti Rock Carvings,Rock Carvings,700,1.5,4.5,20,No,No weekly off (open all week),Historical,Yes,0.025,Morning,explicit_none,Unakoti Rock Carvings,None
+ATT_285,Central,Chhattisgarh,Bastar,Chitrakote Falls,Waterfall,Not available in dataset,1.5,4.6,0,No,No weekly off (open all week),Nature,Yes,0.19,Morning,explicit_none,Chitrakote Falls,establishment_year
+ATT_286,North Eastern,Nagaland,Dzükou Valley,Dzükou Valley,Valley,Not available in dataset,3.0,4.7,0,No,No weekly off (open all week),Trekking,Yes,0.01,Afternoon,explicit_none,Dzükou Valley,establishment_year
+ATT_287,Southern,Puducherry,Puducherry,Promenade Beach,Beach,Not available in dataset,1.0,4.5,0,Yes,No weekly off (open all week),Recreational,Yes,0.09,Morning,explicit_none,Promenade Beach,establishment_year
+ATT_288,Southern,Puducherry,Auroville,Auroville,Township,1968,2.0,4.1,0,Yes,No weekly off (open all week),Cultural,Yes,0.035,All,explicit_none,Auroville,None
+ATT_289,Southern,Puducherry,Puducherry,Paradise Beach,Beach,Not available in dataset,1.0,4.5,200,Yes,No weekly off (open all week),Recreational,Yes,0.015,Morning,explicit_none,Paradise Beach,establishment_year
+ATT_290,Southern,Andaman and Nicobar Islands,Port Blair,Cellular Jail,Landmark,1906,1.5,4.7,30,Yes,Monday,Historical,Yes,0.12,Afternoon,specified_day,Cellular Jail,None
+ATT_291,Southern,Andaman and Nicobar Islands,Havelock Island,Radhanagar Beach,Beach,Not available in dataset,1.0,4.8,0,No,No weekly off (open all week),Nature,Yes,0.09,Morning,explicit_none,Radhanagar Beach,establishment_year
+ATT_292,Southern,Andaman and Nicobar Islands,Neil Island,Bharatpur Beach,Beach,Not available in dataset,1.0,4.5,0,No,No weekly off (open all week),Nature,Yes,0.04,Morning,explicit_none,Bharatpur Beach,establishment_year
+ATT_293,Southern,Andaman and Nicobar Islands,Baratang Island,Limestone Caves,Natural Feature,Not available in dataset,1.5,4.4,250,No,No weekly off (open all week),Nature,Yes,0.015,Morning,explicit_none,Limestone Caves,establishment_year
+ATT_294,Western,Daman and Diu,Diu,Naida Caves,Cave,Not available in dataset,1.0,4.5,0,No,No weekly off (open all week),Nature,Yes,0.6,Afternoon,explicit_none,Naida Caves,establishment_year
+ATT_295,Western,Daman and Diu,Diu,Diu Fort,Fort,1535,1.5,4.6,0,No,No weekly off (open all week),Historical,Yes,1.2,Afternoon,explicit_none,Diu Fort,None
+ATT_296,Eastern,Jharkhand,Deoghar,Baba Baidyanath Temple,Temple,Not available in dataset,1.0,4.7,0,Yes,No weekly off (open all week),Religious,Yes,1.8,All,explicit_none,Baba Baidyanath Temple,establishment_year
+ATT_297,Eastern,Jharkhand,Ranchi,Pahari Mandir,Temple,Not available in dataset,1.0,4.6,0,Yes,No weekly off (open all week),Religious,Yes,0.13,All,explicit_none,Pahari Mandir,establishment_year
+ATT_298,Eastern,Bihar,Bodh Gaya,Mahabodhi Temple,Temple,-260,1.5,4.7,0,Yes,No weekly off (open all week),Religious,Yes,0.2,All,explicit_none,Mahabodhi Temple,None
+ATT_299,Eastern,Bihar,Patna,Sanjay Gandhi Biological Park,Zoo,Not available in dataset,2.5,4.3,30,Yes,No weekly off (open all week),Wildlife,Yes,0.5,All,explicit_none,Sanjay Gandhi Biological Park,establishment_year
+ATT_300,Eastern,Bihar,Patna,Takhat Shri Harimandir Ji Patna Sahib,Gurudwara,Not available in dataset,1.0,4.7,0,Yes,No weekly off (open all week),Religious,Yes,0.25,All,explicit_none,Takhat Shri Harimandir Ji Patna Sahib,establishment_year
+ATT_301,Eastern,Bihar,Patna,Budhha Smriti Park,Park,Not available in dataset,1.0,4.4,10,Yes,No weekly off (open all week),Cultural,Yes,0.31,All,explicit_none,Budhha Smriti Park,establishment_year
+ATT_302,Northern,Haryana,Gurugram,Kingdom of Dreams,Entertainment,2010,3.0,4.4,1100,Yes,Monday,Entertainment,Yes,0.3,Afternoon,specified_day,Kingdom of Dreams,None
+ATT_303,Northern,Haryana,Gurugram,Ambience Mall,Mall,Not available in dataset,2.0,4.6,0,Yes,No weekly off (open all week),Shopping,Yes,1.2,Afternoon,explicit_none,Ambience Mall,establishment_year
+ATT_304,Northern,Haryana,Gurugram,DLF CyberHub,Commercial Complex,Not available in dataset,2.0,4.7,0,Yes,No weekly off (open all week),Entertainment,Yes,0.71,Afternoon,explicit_none,DLF CyberHub,establishment_year
+ATT_305,Northern,Delhi,Delhi,Gurudwara Bangla Sahib,Gurudwara,Not available in dataset,1.0,4.8,0,Yes,No weekly off (open all week),Religious,Yes,1.05,All,explicit_none,Gurudwara Bangla Sahib,establishment_year
+ATT_306,Northern,Uttarakhand,Kedarnath,Kedarnath,Temple,Not available in dataset,1.5,4.8,0,No,No weekly off (open all week),Religious,No,2.0,All,explicit_none,Kedarnath,establishment_year
+ATT_307,Central,Uttar Pradesh,Noida,DLF Mall of India,Mall,2016,2.0,4.6,0,Yes,No weekly off (open all week),Shopping,Yes,1.5,All,explicit_none,DLF Mall of India,None
+ATT_308,Central,Uttar Pradesh,Greater Noida,The Grand Venice Mall,Mall,Not available in dataset,2.0,4.2,0,Yes,No weekly off (open all week),Shopping,Yes,0.45,All,explicit_none,The Grand Venice Mall,establishment_year
+ATT_309,Southern,Karnataka,Bengaluru,Wonderla Amusement Park,Amusement Park,2005,4.0,4.5,890,Yes,No weekly off (open all week),Entertainment,Yes,0.95,All,explicit_none,Wonderla Amusement Park (Bengaluru),None
+ATT_310,Eastern,Odisha,Bhubaneswar,Nandankanan Zoological Park,Zoo,1960,3.0,4.4,50,Yes,Monday,Wildlife,Yes,0.81,Afternoon,specified_day,Nandankanan Zoological Park,None
+ATT_311,Southern,Karnataka,Bengaluru,Orion Mall,Mall,2012,2.0,4.5,0,Yes,No weekly off (open all week),Shopping,Yes,1.8,All,explicit_none,Orion Mall,None
+ATT_312,Southern,Telangana,Hyderabad,Inorbit Mall Cyberabad,Mall,2004,2.0,4.5,0,Yes,No weekly off (open all week),Shopping,Yes,1.2,All,explicit_none,Inorbit Mall Cyberabad,None
+ATT_313,Northern,Delhi,Delhi,Jama Masjid,Mosque,1656,1.0,4.5,0,Yes,No weekly off (open all week),Historical,Yes,0.49,All,explicit_none,Jama Masjid,None
+ATT_314,Central,Uttar Pradesh,Greater Noida,Buddh International Circuit,Race Track,2011,2.0,4.6,1500,Yes,Sunday,Sports,Yes,7.4,All,specified_day,Buddh International Circuit,None
+ATT_315,Central,Uttar Pradesh,Lucknow,Phoenix Palassio,Mall,2020,2.0,4.6,0,Yes,No weekly off (open all week),Shopping,Yes,0.35,All,explicit_none,Phoenix Palassio,None
+ATT_316,Southern,Kerala,Kochi,LuLu International Shopping Mall,Mall,2013,3.0,4.6,0,Yes,No weekly off (open all week),Shopping,Yes,1.9,All,explicit_none,LuLu International Shopping Mall,None
+ATT_317,Northern,Delhi,Delhi,Rail Museum,Museum,1977,2.0,4.4,50,Yes,Monday,Cultural,Yes,0.24,Morning,specified_day,Rail Museum,None
+ATT_318,North Eastern,Meghalaya,Cherrapunji,Living Root Bridge,Natural Feature,Not available in dataset,2.0,4.6,0,No,No weekly off (open all week),Nature,Yes,0.06,Morning,explicit_none,Living Root Bridge,establishment_year
+ATT_319,Western,Gujarat,Gandhinagar,Akshardham,Temple,1992,3.0,4.6,0,Yes,Monday,Religious,No,0.18,All,specified_day,Akshardham,None
+ATT_320,Central,Uttar Pradesh,Agra,Agra Fort,Fort,1565,2.0,4.5,40,Yes,No weekly off (open all week),Historical,Yes,1.3,Afternoon,explicit_none,Agra Fort,None
+ATT_321,Central,Madhya Pradesh,Bhopal,Madhya Pradesh Tribal Museum,Museum,2013,2.0,4.7,10,Yes,Monday,Cultural,Yes,0.15,All,specified_day,Madhya Pradesh Tribal Museum,None
+ATT_322,Northern,Rajasthan,Jaipur,City Palace,Palace,1727,2.0,4.4,200,Yes,No weekly off (open all week),Historical,Yes,0.51,Morning,explicit_none,City Palace (Jaipur),None
+ATT_323,Northern,Rajasthan,Jaipur,Albert Hall Museum,Museum,1887,2.0,4.5,200,Yes,No weekly off (open all week),Historical,Yes,0.63,All,explicit_none,Albert Hall Museum,None

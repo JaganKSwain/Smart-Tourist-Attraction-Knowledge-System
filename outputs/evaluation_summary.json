@@ -1,0 +1,87 @@
+{
+  "benchmark_size": 25,
+  "clean_dataset_rows": 323,
+  "duplicates_removed": 2,
+  "overall": {
+    "BaselineEngine": {
+      "queries": 25,
+      "avg_relevance_score": 0.48,
+      "avg_factual_agreement_pct": 92.0,
+      "unknown_coverage_pct": 0.0,
+      "avg_nearby_pois": 0.0
+    },
+    "KnowledgeGraphEngine": {
+      "queries": 25,
+      "avg_relevance_score": 1.0,
+      "avg_factual_agreement_pct": 100.0,
+      "unknown_coverage_pct": 100.0,
+      "avg_nearby_pois": 2.48
+    }
+  },
+  "by_category": {
+    "Exact Lookup": {
+      "BaselineEngine": {
+        "queries": 6,
+        "avg_relevance_score": 0.8,
+        "avg_factual_agreement_pct": 100.0,
+        "unknown_coverage_pct": null,
+        "avg_nearby_pois": 0.0
+      },
+      "KnowledgeGraphEngine": {
+        "queries": 6,
+        "avg_relevance_score": 1.0,
+        "avg_factual_agreement_pct": 100.0,
+        "unknown_coverage_pct": null,
+        "avg_nearby_pois": 2.5
+      }
+    },
+    "Contextual / Nearby POI": {
+      "BaselineEngine": {
+        "queries": 6,
+        "avg_relevance_score": 0.4,
+        "avg_factual_agreement_pct": 100.0,
+        "unknown_coverage_pct": null,
+        "avg_nearby_pois": 0.0
+      },
+      "KnowledgeGraphEngine": {
+        "queries": 6,
+        "avg_relevance_score": 1.0,
+        "avg_factual_agreement_pct": 100.0,
+        "unknown_coverage_pct": null,
+        "avg_nearby_pois": 4.33
+      }
+    },
+    "Multi-Constraint Filter": {
+      "BaselineEngine": {
+        "queries": 7,
+        "avg_relevance_score": 0.343,
+        "avg_factual_agreement_pct": 71.43,
+        "unknown_coverage_pct": null,
+        "avg_nearby_pois": 0.0
+      },
+      "KnowledgeGraphEngine": {
+        "queries": 7,
+        "avg_relevance_score": 1.0,
+        "avg_factual_agreement_pct": 100.0,
+        "unknown_coverage_pct": null,
+        "avg_nearby_pois": 0.0
+      }
+    },
+    "Unknown-Attribute Trap": {
+      "BaselineEngine": {
+        "queries": 6,
+        "avg_relevance_score": 0.4,
+        "avg_factual_agreement_pct": 100.0,
+        "unknown_coverage_pct": 0.0,
+        "avg_nearby_pois": 0.0
+      },
+      "KnowledgeGraphEngine": {
+        "queries": 6,
+        "avg_relevance_score": 1.0,
+        "avg_factual_agreement_pct": 100.0,
+        "unknown_coverage_pct": 100.0,
+        "avg_nearby_pois": 3.5
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "source_file": "data\\Top Indian Places to Visit.csv",
+  "raw_row_count": 325,
+  "clean_row_count": 323,
+  "duplicates_removed_count": 2,
+  "removed_duplicates": [
+    {
+      "name": "Thiksey Monastery",
+      "city": "Leh",
+      "kept_orig_row": 201,
+      "dropped_orig_row": 210,
+      "reason": "duplicate (name, city); kept higher completeness record",
+      "differences": [
+        "entrance_fee_inr: kept=np.int64(20), dropped=30"
+      ]
+    },
+    {
+      "name": "Ramanathaswamy Temple",
+      "city": "Rameswaram",
+      "kept_orig_row": 238,
+      "dropped_orig_row": 314,
+      "reason": "duplicate (name, city); kept higher completeness record",
+      "differences": [
+        "establishment_year: kept='12th century', dropped='Not available in dataset'",
+        "google_rating: kept=np.float64(4.6), dropped=4.7",
+        "airport_within_50km: kept='No', dropped='Yes'",
+        "google_reviews_lakhs: kept=np.float64(0.01), dropped=0.1"
+      ]
+    }
+  ],
+  "dropped_columns": [
+    "Unnamed: 0"
+  ],
+  "state_alias_merges": {
+    "Maharastra -> Maharashtra": 20
+  },
+  "city_alias_merges": {
+    "Bangalore -> Bengaluru": 5,
+    "New Delhi -> Delhi": 3
+  },
+  "best_time_alias_merges": {
+    "Anytime -> All": 1
+  },
+  "ambiguous_weekly_off_flagged": [
+    "Karla Caves (Lonavala)"
+  ],
+  "missing_attribute_counts": {
+    "establishment_year": 110,
+    "weekly_off": 1
+  },
+  "unique_zones": 6,
+  "unique_states": 32,
+  "unique_cities": 212,
+  "unique_categories": 78,
+  "unique_significance": 25,
+  "shared_name_disambiguated": [
+    "City Palace (Jaipur)",
+    "City Palace (Udaipur)",
+    "Wonderla Amusement Park (Bengaluru)",
+    "Wonderla Amusement Park (Kochi)"
+  ],
+  "unavailable_schema_attributes": {
+    "opening_hours": "Exact opening and closing hours",
+    "coordinates": "GPS latitude/longitude coordinates",
+    "phone": "Contact phone number or website",
+    "ticket_url": "Online ticket booking URL",
+    "parking": "Parking availability",
+    "wheelchair_access": "Wheelchair accessibility",
+    "dress_code": "Dress code or entry rules",
+    "distance_km": "Exact road distance between attractions (km)"
+  }
+}
