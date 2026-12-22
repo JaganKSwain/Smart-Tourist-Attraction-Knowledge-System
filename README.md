@@ -4,6 +4,8 @@
 * **Roll Number:** `202457665`
 * **Section / Department:** `CSE-F` | `AIML`, Department of Computer Science and Engineering, NIST University
 
+* **Repository:** https://github.com/JaganKSwain/Smart-Tourist-Attraction-Knowledge-System
+
 A complete, grounded **Knowledge Graph Question-Answering System** built over the Kaggle *Top Indian Places to Visit* dataset (`325` raw rows → **`323` unique attractions**). It replaces isolated name lists with structured, contextual answers—showing location hierarchy, category, significance, entrance fees, ratings, visit duration, DSLR rules, weekly off, and nearby points of interest (POIs)—while enforcing **zero hallucinations** and explicit missing-data reporting.
 
 ---
@@ -11,10 +13,14 @@ A complete, grounded **Knowledge Graph Question-Answering System** built over th
 ## Quick Start
 
 ### Option 1: Run the Standalone Windows Executable (No Python Required)
-Double-click **`dist\SmartTouristKG.exe`** (wait a few seconds on first launch while PyInstaller unpacks). It prints the local URL (`http://localhost:8501`) in the console window and opens your browser automatically. Press `Ctrl+C` (or close the console window) to stop it.
+Because `dist/SmartTouristKG.exe` (~138 MB) exceeds GitHub's 100 MB file limit, it is excluded from Git via `.gitignore`. Build it locally using the command in **Rebuild the Executable** below, then double-click **`dist\SmartTouristKG.exe`** (wait a few seconds on first launch while PyInstaller unpacks). It prints the local URL (`http://localhost:8501`) in the console window and opens your browser automatically. Press `Ctrl+C` (or close the console window) to stop it.
 
-### Option 2: Run from Source
+### Option 2: Clone & Run from Source
 ```powershell
+# 0. Clone the repository
+git clone https://github.com/JaganKSwain/Smart-Tourist-Attraction-Knowledge-System.git
+cd Smart-Tourist-Attraction-Knowledge-System
+
 # 1. Create a Python 3.11 virtual environment and install dependencies
 uv venv --python 3.11 .venv
 uv pip install --python .venv\Scripts\python.exe -r requirements.txt
@@ -66,7 +72,9 @@ uv pip install --python .venv\Scripts\python.exe -r requirements.txt
 ├── tests/
 │   └── test_system.py                 # Automated pytest suite (4 tests)
 ├── dist/
-│   └── SmartTouristKG.exe             # Standalone Windows executable
+│   └── SmartTouristKG.exe             # Standalone Windows executable (local build; gitignored)
+├── .gitignore                         # Excludes .venv/, build/, dist/, *.exe, caches & OS files
+├── Smart Tourist Attraction Knowledge System.pptx # Project presentation slides
 ├── app.py                             # Redesigned 4-tab Streamlit UI
 ├── launcher.py                        # Frozen-exe Streamlit launcher (uses sys._MEIPASS)
 ├── build_exe.spec                     # PyInstaller spec bundling app, data, charts & deps
@@ -172,7 +180,9 @@ Replaced default Streamlit styling with a modern **dark slate, warm amber (`#F59
 ---
 
 ## Key Submission Artifacts
-* **Live Executable:** `dist/SmartTouristKG.exe`
+* **GitHub Repository:** https://github.com/JaganKSwain/Smart-Tourist-Attraction-Knowledge-System
+* **Presentation Slides:** `Smart Tourist Attraction Knowledge System.pptx`
+* **Live Executable (local build):** `dist/SmartTouristKG.exe`
 * **Report Draft:** `docs/project-report.md`
 * **Report Charts:** `outputs/benchmark_comparison.png`, `outputs/dataset_and_graph_overview.png`
 * **Evaluation Data:** `outputs/evaluation_summary.json`, `outputs/evaluation_details.csv`
