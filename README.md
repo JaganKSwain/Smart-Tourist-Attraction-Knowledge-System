@@ -1,7 +1,7 @@
 # Smart Tourist Attraction Knowledge System (`AIML-072`)
 
-* **Student Name:** Anwesha Behera
-* **Roll Number:** `202457665`
+* **Student Name:** Jagan Kumar Swain
+* **Roll Number:** `202456652`
 * **Section / Department:** `CSE-F` | `AIML`, Department of Computer Science and Engineering, NIST University
 
 * **Repository:** https://github.com/JaganKSwain/Smart-Tourist-Attraction-Knowledge-System
